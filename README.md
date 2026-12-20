@@ -1,7 +1,8 @@
 # Javier Gonzalo Andrés (@javilatte)
 
 -  Techie and electronics enthusiast
--  Software Engineer at [AIR Institute](https://air-institute.com)
+-  Software Engineer
+-  Software Delivery Coordinator @ [AIR Institute](https://air-institute.com)
 - 📍 Spain
 - 🌐 [Personal website](https://jagoan.es)
 - I have a passion for self-hosted solutions and off-grid services
